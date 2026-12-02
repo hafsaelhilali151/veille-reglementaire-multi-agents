@@ -112,7 +112,7 @@ def rechercher(question: str, k: int = 5, filtres: dict | None = None,
     resultats, deja_vus = [], set()
     for id_ in sorted(scores, key=scores.get, reverse=True):
         m = metas[position[id_]]
-        cle = (m["code"], m["version"], m["article"])
+        cle = (m["code"], m["article"])
         if cle in deja_vus:           # un article long peut avoir plusieurs chunks
             continue
         deja_vus.add(cle)

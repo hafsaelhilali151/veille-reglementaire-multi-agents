@@ -28,6 +28,17 @@ LEGIFRANCE_TEXTS = {
     "LOI_INFORMATIQUE_LIBERTES": "LEGITEXT000006068624",  # loi n° 78-17 du 6 janvier 1978
 }
 
+# --- Veille : quelles versions comparer ? ---------------------------------------
+# EUR-Lex : deux numéros CELEX (texte d'origine → version consolidée).
+# Légifrance : deux DATES (version en vigueur à chaque date ; "aujourd'hui" = date du jour).
+SURVEILLANCE = [
+    {"source": "eurlex", "code": "RGPD", "ancienne": "32016R0679", "nouvelle": "02016R0679-20160504"},
+    {"source": "legifrance", "code": "LOI_INFORMATIQUE_LIBERTES", "id": "LEGITEXT000006068624",
+     "ancienne": os.getenv("VEILLE_DATE_DEBUT", "2024-01-01"), "nouvelle": "aujourd'hui"},
+]
+# Nombre maximal de modifications envoyées au LLM par exécution (~80 s chacune sur CPU).
+MAX_ANALYSES = int(os.getenv("MAX_ANALYSES", "5"))
+
 # --- RAG ----------------------------------------------------------------------
 CHROMA_DIR = DATA_DIR / "chroma"
 COLLECTION = "textes_juridiques"

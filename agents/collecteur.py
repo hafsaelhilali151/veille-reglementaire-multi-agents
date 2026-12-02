@@ -50,6 +50,10 @@ def collecter_eurlex(code: str, celex: str, langue: str = "FR") -> TexteJuridiqu
     url = f"https://eur-lex.europa.eu/legal-content/{langue}/TXT/HTML/?uri=CELEX:{celex}"
     reponse = requests.get(url, headers=HEADERS, timeout=60)
     reponse.raise_for_status()
+    if reponse.status_code != 200 or len(reponse.content) < 1000:
+        # EUR-Lex renvoie « 202 + page vide » quand sa protection anti-robots se déclenche.
+        raise RuntimeError(f"EUR-Lex a bloqué la requête (HTTP {reponse.status_code}, page vide : "
+                           "protection anti-robots). Réessayer plus tard.")
     soup = BeautifulSoup(reponse.text, "html.parser")
 
     titre_el = soup.find(class_="oj-doc-ti") or soup.find("title")
@@ -57,11 +61,15 @@ def collecter_eurlex(code: str, celex: str, langue: str = "FR") -> TexteJuridiqu
 
     articles = _articles_eurlex_balises(soup) or _articles_par_regex(soup.get_text("\n"))
 
-    # Date de version : celle de la consolidation si présente dans le CELEX.
-    m = re.search(r"-(\d{8})$", celex)
-    date_version = datetime.strptime(m.group(1), "%Y%m%d").date().isoformat() if m else "origine"
+    if not articles:
+        raise RuntimeError(f"EUR-Lex {celex} : aucun article trouvé dans la page.")
+    return TexteJuridique("UE", code, celex, titre, date_version_celex(celex), url, articles)
 
-    return TexteJuridique("UE", code, celex, titre, date_version, url, articles)
+
+def date_version_celex(celex: str) -> str:
+    """Date de la consolidation si présente dans le CELEX (0…-AAAAMMJJ), sinon « origine »."""
+    m = re.search(r"-(\d{8})$", celex)
+    return datetime.strptime(m.group(1), "%Y%m%d").date().isoformat() if m else "origine"
 
 
 def _articles_eurlex_balises(soup: BeautifulSoup) -> list[Article]:
@@ -160,20 +168,34 @@ def collecter_legifrance(code: str, legitext: str, date_version: date | None = N
     d = r.json()
 
     articles: list[Article] = []
-    _parcourir_sections_legifrance(d, articles)
+    _parcourir_sections_legifrance(d, articles, horodatage_ms)
+    articles.sort(key=lambda a: _cle_tri_numero(a.numero))
     url = f"https://www.legifrance.gouv.fr/loda/id/{legitext}/{date_version.isoformat()}"
     titre = d.get("title") or d.get("titre") or legitext
     return TexteJuridique("FR", code, legitext, titre, date_version.isoformat(), url, articles)
 
 
-def _parcourir_sections_legifrance(noeud: dict, sortie: list[Article]) -> None:
-    """La réponse Légifrance est un arbre (sections > sous-sections > articles)."""
+def _cle_tri_numero(numero: str) -> tuple:
+    """Tri naturel : 2 < 10 < 10-1 < 10 bis."""
+    return tuple(int(p) if p.isdigit() else p for p in re.findall(r"\d+|[a-z]+", numero.lower()))
+
+
+def _parcourir_sections_legifrance(noeud: dict, sortie: list[Article], date_ms: int) -> None:
+    """La réponse Légifrance est un arbre (sections > sous-sections > articles).
+
+    L'API renvoie aussi les articles ABROGÉS : on ne garde que ceux en vigueur à
+    la date demandée (dateDebut ≤ date < dateFin), ce qui donne la bonne version
+    du texte à n'importe quelle date passée.
+    """
     for a in noeud.get("articles") or []:
+        debut, fin = int(a.get("dateDebut") or 0), int(a.get("dateFin") or 2**62)
+        if not debut <= date_ms < fin:
+            continue
         contenu = BeautifulSoup(a.get("content") or "", "html.parser").get_text("\n")
         if contenu.strip():
             sortie.append(Article(str(a.get("num") or a.get("id")), "", _nettoyer(contenu)))
     for s in noeud.get("sections") or []:
-        _parcourir_sections_legifrance(s, sortie)
+        _parcourir_sections_legifrance(s, sortie, date_ms)
 
 
 # --------------------------------------------------------------------------- #

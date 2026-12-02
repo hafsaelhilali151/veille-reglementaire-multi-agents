@@ -27,6 +27,12 @@ import llm
 from rag.recherche import rechercher
 from schemas import Analyse, Changement
 
+# Le LLM recopie parfois la consigne (« une phrase : … ») : on la retire.
+RE_CONSIGNE = re.compile(r"^\s*une phrase\s*:\s*", re.IGNORECASE)
+# Explications où le LLM reconnaît lui-même que la source n'a pas de rapport.
+RE_NEGATION = re.compile(r"\b(n'est pas lié|ne sont pas liés|pas de lien|aucun lien|ne concerne pas|"
+                         r"n'a pas de rapport|sans rapport|ne mentionne pas)", re.IGNORECASE)
+
 NATURES = {"forme", "fond"}
 NIVEAUX = {"faible", "moyen", "élevé"}
 MAX_TENTATIVES = 2
@@ -111,13 +117,13 @@ Réponds avec ce JSON exactement :
 {{
   "nature": "forme" ou "fond",
   "niveau_impact": "faible", "moyen" ou "élevé",
-  "resume": "une phrase : ce qui change concrètement",
+  "resume": "ce qui change concrètement, en une seule phrase",
   "acteurs": ["qui est concerné"],
   "obligations": ["ce que ces acteurs doivent faire différemment"],
   "liens": [{{"source": numéro de la source (1, 2, 3…), "explication": "pourquoi elle est liée"}}]
 }}
 Règles : « forme » = orthographe, traduction, renvoi, sans effet juridique → impact « faible ».
-Ne garde dans "liens" que les sources vraiment liées ; si aucune ne l'est, mets "liens": []."""
+Dans "liens", N'INCLUS PAS une source sans rapport direct avec le changement ; si aucune n'est liée, mets "liens": [].""" 
 
 
 def _numero_source(lien) -> int | None:
@@ -178,15 +184,25 @@ def analyser(ch: Changement, k_sources: int = 4) -> Analyse:
     # Après les essais, on corrige ce qui peut l'être et on garde une trace.
     nature = "fond" if raisons else (reponse.get("nature") if reponse.get("nature") in NATURES else "fond")
     niveau = reponse.get("niveau_impact") if reponse.get("niveau_impact") in NIVEAUX else "moyen"
+    if raisons and reponse.get("nature") != "fond" and niveau == "faible":
+        # Le LLM a jugé l'impact en croyant à une simple correction de forme :
+        # ce jugement n'est plus fiable, on le relève au niveau « moyen ».
+        niveau = "moyen"
+        avertissements.append("impact « faible » relevé à « moyen » (évalué par le LLM sur une nature erronée)")
     liens = []   # le numéro de source est remplacé par la vraie citation : aucune invention possible
     for lien in reponse.get("liens") or []:
         n = _numero_source(lien)
         if n is not None and 1 <= n <= len(passages):
-            explication = lien.get("explication", "") if isinstance(lien, dict) else ""
-            liens.append({"citation": citations[n - 1], "explication": str(explication)})
+            explication = str(lien.get("explication", "") if isinstance(lien, dict) else "")
+            if RE_NEGATION.search(explication):
+                # Le LLM a lui-même écrit que la source n'est pas liée : on l'écarte.
+                avertissements.append(f"lien {citations[n - 1]} écarté (jugé non lié par le LLM)")
+                continue
+            liens.append({"citation": citations[n - 1], "explication": explication})
+    resume = RE_CONSIGNE.sub("", str(reponse.get("resume", ""))).strip()
     return Analyse(
         ch.juridiction, ch.code, ch.article, ch.type, nature, niveau,
-        str(reponse.get("resume", "")).strip() or "Analyse indisponible.",
+        (resume[:1].upper() + resume[1:]) or "Analyse indisponible.",
         [str(a) for a in reponse.get("acteurs") or []],
         [str(o) for o in reponse.get("obligations") or []],
         liens, citations, "llm", tentative,

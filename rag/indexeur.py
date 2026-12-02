@@ -77,6 +77,9 @@ def indexer(fichiers: list[Path] | None = None) -> int:
     for f in fichiers:
         texte = TexteJuridique.charger(f)
         ids, docs, metas = chunks_du_texte(texte)
+        if ids and col.get(ids=[ids[0], ids[-1]])["ids"].__len__() == 2:
+            print(f"  {f.name:<45} déjà indexé")       # évite de recalculer les embeddings
+            continue
         # upsert : relancer l'indexation ne crée pas de doublons.
         for debut in range(0, len(ids), 64):
             fin = debut + 64

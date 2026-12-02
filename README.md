@@ -6,6 +6,29 @@ leurs évolutions, analyse leur impact par RAG et rédige une note de veille.
 **Périmètre :** protection des données et IA. RGPD + AI Act (EUR-Lex) ;
 loi Informatique et Libertés (Légifrance).
 
+## Lancer la veille complète
+```
+python graph.py
+```
+Résultat : une note Markdown dans `data/notes/`. Exemple : [note du 02/12/2026](data/notes/note_veille_2026-12-02.md).
+
+## Architecture (graphe LangGraph)
+```mermaid
+flowchart TD
+    D([Début]) --> C[Collecteur-Textes<br/>EUR-Lex + Légifrance]
+    C -->|textes collectés| I[Indexation RAG<br/>ChromaDB]
+    C -.->|aucun texte| R
+    I --> K[Comparateur-Versions<br/>difflib]
+    K -->|modifications| P[Planification<br/>règles + priorités]
+    K -.->|aucune modification| R
+    P --> A[Analyste-Impact<br/>RAG + LLM + vérification]
+    A --> R[Rédacteur-Note<br/>gabarit + synthèse vérifiée]
+    R --> F([Fin])
+```
+Un état partagé circule entre les nœuds. Les flèches en pointillé sont des arêtes conditionnelles.
+La planification envoie au LLM seulement les `MAX_ANALYSES` modifications prioritaires
+(indices de fond d'abord, puis articles modifiés, ajoutés, supprimés).
+
 ## Installation
 ```
 python -m venv .venv
@@ -78,6 +101,7 @@ python -m agents.analyste 65 70      # seulement certains articles
 - [x] Comparateur-Versions
 - [x] RAG (ChromaDB + embeddings multilingues + BM25)
 - [x] Analyste-Impact
-- [ ] Rédacteur-Note
-- [ ] Orchestration LangGraph + interface Streamlit
+- [x] Rédacteur-Note (gabarit Markdown + synthèse LLM vérifiée)
+- [x] Orchestration LangGraph (graph.py)
+- [ ] Interface Streamlit
 - [ ] Évaluation
