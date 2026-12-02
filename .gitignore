@@ -1,0 +1,10 @@
+# Secrets : identifiants PISTE / Légifrance (ne JAMAIS publier)
+.env
+
+# Environnement Python (se recrée avec : pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Base vectorielle (se régénère avec : python -m rag.indexeur)
+data/chroma/

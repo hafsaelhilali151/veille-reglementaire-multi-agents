@@ -1,0 +1,9 @@
+requests>=2.31
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+charset_normalizer>=3.0
+# RAG
+chromadb>=0.5
+sentence-transformers>=3.0
+rank-bm25>=0.2
+# Étapes suivantes : langgraph, streamlit, ragas
