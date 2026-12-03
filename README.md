@@ -12,6 +12,14 @@ python graph.py
 ```
 Résultat : une note Markdown dans `data/notes/`. Exemple : [note du 02/12/2026](data/notes/note_veille_2026-12-02.md).
 
+## Interface de démonstration
+```
+streamlit run app.py
+```
+Cinq onglets : **Présentation** (graphe et évaluation), **Comparer** (diff coloré entre deux versions,
+sans IA), **Question au RAG** (recherche hybride, réponse sourcée facultative par le LLM),
+**Lancer la veille** (exécution du graphe étape par étape) et **Notes de veille**.
+
 ## Architecture (graphe LangGraph)
 ```mermaid
 flowchart TD
@@ -103,5 +111,5 @@ python -m agents.analyste 65 70      # seulement certains articles
 - [x] Analyste-Impact
 - [x] Rédacteur-Note (gabarit Markdown + synthèse LLM vérifiée)
 - [x] Orchestration LangGraph (graph.py)
-- [ ] Interface Streamlit
+- [x] Interface Streamlit (app.py)
 - [ ] Évaluation
