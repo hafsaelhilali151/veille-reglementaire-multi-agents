@@ -49,12 +49,18 @@ def collecter_eurlex(code: str, celex: str, langue: str = "FR") -> TexteJuridiqu
     """
     url = f"https://eur-lex.europa.eu/legal-content/{langue}/TXT/HTML/?uri=CELEX:{celex}"
     reponse = requests.get(url, headers=HEADERS, timeout=60)
-    reponse.raise_for_status()
     if reponse.status_code != 200 or len(reponse.content) < 1000:
         # EUR-Lex renvoie « 202 + page vide » quand sa protection anti-robots se déclenche.
-        raise RuntimeError(f"EUR-Lex a bloqué la requête (HTTP {reponse.status_code}, page vide : "
-                           "protection anti-robots). Réessayer plus tard.")
-    soup = BeautifulSoup(reponse.text, "html.parser")
+        # Secours : le Cellar de l'Office des publications, l'API officielle prévue pour
+        # les accès automatisés, qui sert le même document.
+        cellar = f"https://publications.europa.eu/resource/celex/{celex}"
+        reponse = requests.get(cellar, timeout=90, headers={
+            **HEADERS, "Accept": "application/xhtml+xml, text/html", "Accept-Language": "fra"})
+        if reponse.status_code != 200 or len(reponse.content) < 1000:
+            raise RuntimeError(f"EUR-Lex a bloqué la requête (protection anti-robots) et le Cellar "
+                               f"a répondu HTTP {reponse.status_code}. Réessayer plus tard.")
+        url = cellar
+    soup = BeautifulSoup(reponse.content, "html.parser")
 
     titre_el = soup.find(class_="oj-doc-ti") or soup.find("title")
     titre = _nettoyer(titre_el.get_text(" ")) if titre_el else celex
@@ -83,6 +89,7 @@ def _articles_eurlex_balises(soup: BeautifulSoup) -> list[Article]:
         ti = div.find(class_=["oj-ti-art", "title-article-norm"])
         sti = div.find(class_=["oj-sti-art", "stitle-article-norm"])
         numero = re.sub(r"(?i)^article\s+", "", _nettoyer(ti.get_text(" "))) if ti else div["id"][4:]
+        numero = "1" if numero.lower() in ("premier", "1er") else numero   # « Article premier »
         intitule = _nettoyer(sti.get_text(" ")) if sti else ""
         for el in (ti, sti):
             if el:

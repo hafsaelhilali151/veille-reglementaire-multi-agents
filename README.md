@@ -112,4 +112,4 @@ python -m agents.analyste 65 70      # seulement certains articles
 - [x] Rédacteur-Note (gabarit Markdown + synthèse LLM vérifiée)
 - [x] Orchestration LangGraph (graph.py)
 - [x] Interface Streamlit (app.py)
-- [ ] Évaluation
+- [x] Évaluation (voir [eval/RESULTATS.md](eval/RESULTATS.md))

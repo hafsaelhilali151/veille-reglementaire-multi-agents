@@ -1,0 +1,160 @@
+{
+ "resume": {
+  "n": 8,
+  "taux_cite_une_source": 1.0,
+  "sources_inventees_total": 0,
+  "taux_cite_l_attendu": 0.875,
+  "taux_attendu_dans_contexte": 1.0,
+  "duree_moyenne_s": 94.5
+ },
+ "detail": [
+  {
+   "jeu": "UE",
+   "question": "Quels grands principes doit respecter tout traitement de données personnelles ?",
+   "reponse": "Tout traitement de données personnelles doit respecter les principes suivants, comme définis dans le RGPD (Article 5) : la licéité, la loyauté et la transparence (source **[RGPD, art. 5]**), la limitation des finalités (source **[RGPD, art. 5]**), l'exactitude et la minimisation des données (sources **[RGPD, art. 5]** et **[RGPD, art. 5]**), ainsi que la protection des données dès la conception et par défaut (source **[RGPD, art. 25]**). Ces principes visent à garantir la protection des données et à préserver les droits des personnes concernées.",
+   "citations": [
+    [
+     "RGPD",
+     "25"
+    ],
+    [
+     "RGPD",
+     "5"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": true,
+   "attendu_dans_contexte": true,
+   "duree_s": 142
+  },
+  {
+   "jeu": "UE",
+   "question": "Une personne peut-elle s'opposer à la prospection commerciale ?",
+   "reponse": "**[RGPD, art. 21]** Oui, selon le RGPD, la personne concernée a le droit de s'opposer à tout moment au traitement des données à caractère personnel à des fins de prospection commerciale. Cette opposition est fondée sur l'article 21, point b) du RGPD, qui stipule que la personne concernée peut s'opposer à tout traitement fondé sur l'article 6, paragraphe 1, point e) ou f), y compris le profilage fondé sur ces dispositions.",
+   "citations": [
+    [
+     "RGPD",
+     "21"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": true,
+   "attendu_dans_contexte": true,
+   "duree_s": 84
+  },
+  {
+   "jeu": "UE",
+   "question": "Quel est le montant maximal des amendes en cas de violation du RGPD ?",
+   "reponse": "Selon l'article 84 du RGPD **[RGPD, art. 84]**, les États membres peuvent déterminer le régime des sanctions pour les violations qui ne font pas l'objet des amendes administratives prévues à l'article 83. Cependant, la Commission européenne est informée des dispositions légales adoptées par chaque État membre. Les sanctions sont effectives, proportionnées et dissuasives. La source est **[RGPD, art. 84]**.",
+   "citations": [
+    [
+     "RGPD",
+     "84"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": false,
+   "attendu_dans_contexte": true,
+   "duree_s": 79
+  },
+  {
+   "jeu": "UE",
+   "question": "Un humain doit-il pouvoir surveiller et arrêter une IA à haut risque ?",
+   "reponse": "**[AI_ACT, art. 14]** Selon l'article 14 de l'AI_ACT, les personnes physiques chargées de surveiller et d'arrêter un système d'IA à haut risque doivent comprendre correctement ses capacités et limites, y compris la capacité à détecter et à traiter les anomalies, les dysfonctionnements et les performances inattendues. Cette surveillance humaine est essentielle pour garantir la sécurité et l'efficacité du système d'IA.",
+   "citations": [
+    [
+     "AI_ACT",
+     "14"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": true,
+   "attendu_dans_contexte": true,
+   "duree_s": 81
+  },
+  {
+   "jeu": "FR",
+   "question": "Quelle est l'autorité française chargée du contrôle de la protection des données ?",
+   "reponse": "**[LOI_INFORMATIQUE_LIBERTES, art. 8]** La Commission nationale de l'informatique et des libertés (CNIL) est l'autorité française chargée du contrôle de la protection des données. Elle est chargée de superviser le respect des dispositions législatives et réglementaires relatives à la protection des données à caractère personnel. Elle peut procéder à des vérifications dans les mêmes conditions que celles prévues à l'article 19, sous réserve de garanties appropriées pour la protection des données à caractère personnel et d'autres libertés et droits fondamentaux.",
+   "citations": [
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "8"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": true,
+   "attendu_dans_contexte": true,
+   "duree_s": 91
+  },
+  {
+   "jeu": "FR",
+   "question": "Quelles mesures le président de la CNIL peut-il prendre contre un responsable de traitement ?",
+   "reponse": "**[LOI_INFORMATIQUE_LIBERTES, art. 20]** Le président de la Commission nationale de l'informatique et des libertés (CNIL) peut mettre en demeure le responsable de traitement ou son sous-traitant de notifier aux destinataires des données les mesures qu'il a prises. Il peut également demander qu'il soit justifié de la mise en conformité dans un délai qu'il fixe, qui peut être de vingt-quatre heures en cas d'urgence. Il peut demander au bureau de rendre publique la mise en demeure. Dans ce cas, la décision de clôture de la procédure de mise en demeure fait l'objet de la même publicité.",
+   "citations": [
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "20"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": true,
+   "attendu_dans_contexte": true,
+   "duree_s": 88
+  },
+  {
+   "jeu": "FR",
+   "question": "Que deviennent mes données personnelles après mon décès ?",
+   "reponse": "Après votre décès, vos données personnelles peuvent être conservées pour des fins de recherche, d'étude ou d'évaluation dans le domaine de la santé, à condition que vous n'ayez pas exprimé votre refus par écrit pendant votre vie **[LOI_INFORMATIQUE_LIBERTES, art. 86]**. Les directives relatives au sort de vos données à caractère personnel après votre décès peuvent être définies par vous-même ou par vos proches, et doivent être enregistrées auprès d'un tiers de confiance numérique certifié par la Commission nationale de l'informatique et des libertés **[LOI_INFORMATIQUE_LIBERTES, art. 85]**. Si vous êtes mineur de moins de quinze ans, le responsable du traitement doit vous informer des données à caractère personnel recueillies sur vous, sauf si vous l'avez été auparavant **[LOI_INFORMATIQUE_LIBERTES, art. 48]**. Les données à caractère personnel fondées sur des faits sont, dans la mesure du possible, distinguées de celles fondées sur des appréciations personnelles **[LOI_INFORMATIQUE_LIBERTES, art. 94]**. Les droits mentionnés au chapitre II s'éteignent au décès de la personne concernée, sauf si des directives particulières ont été définies pour le sort de vos données à caractère personnel après votre décès **[LOI_INFORMATIQUE_LIBERTES, art. 84]**.",
+   "citations": [
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "48"
+    ],
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "84"
+    ],
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "85"
+    ],
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "86"
+    ],
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "94"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": true,
+   "attendu_dans_contexte": true,
+   "duree_s": 107
+  },
+  {
+   "jeu": "FR",
+   "question": "Qui tient le registre des organisations altruistes en matière de données ?",
+   "reponse": "Selon la source **[LOI_INFORMATIQUE_LIBERTES, art. 124-1]**, la Commission nationale de l'informatique et des libertés tient et met à jour le registre public national des organisations altruistes en matière de données reconnues, en tant qu'autorité compétente pour l'enregistrement des organisations altruistes en matière de données en conformité avec le règlement (UE) 2022/868 du Parlement européen et du Conseil du 30 mai 2022.",
+   "citations": [
+    [
+     "LOI_INFORMATIQUE_LIBERTES",
+     "124-1"
+    ]
+   ],
+   "sources_inventees": 0,
+   "cite_une_source": true,
+   "cite_l_attendu": true,
+   "attendu_dans_contexte": true,
+   "duree_s": 84
+  }
+ ]
+}

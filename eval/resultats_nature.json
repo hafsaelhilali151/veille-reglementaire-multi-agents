@@ -1,0 +1,460 @@
+{
+ "detail": [
+  {
+   "code": "RGPD",
+   "article": "4",
+   "nature": "forme",
+   "certitude": "sûr",
+   "justification": "Numéro de note de bas de page (19) devenu (1).",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "9",
+   "nature": "forme",
+   "certitude": "sûr",
+   "justification": "Apostrophe parasite retirée ('État).",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "10",
+   "nature": "forme",
+   "certitude": "sûr",
+   "justification": "Apostrophe parasite retirée ('État).",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "37",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "« et » devient « ou » : la désignation d'un DPO devient obligatoire dès qu'une seule des deux catégories de données est traitée à grande échelle.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "RGPD",
+   "article": "41",
+   "nature": "forme",
+   "certitude": "ambigu",
+   "justification": "« critères d'agrément » devient « exigences relatives à l'agrément » : alignement terminologique de la traduction.",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "42",
+   "nature": "forme",
+   "certitude": "ambigu",
+   "justification": "« exigences » devient « critères », « satisfaites » devient « respectés » : alignement terminologique.",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "43",
+   "nature": "forme",
+   "certitude": "ambigu",
+   "justification": "Terminologie et suppression d'une phrase sur le registre, déjà présente à l'art. 42, paragraphe 8 (doublon).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "RGPD",
+   "article": "47",
+   "nature": "forme",
+   "certitude": "sûr",
+   "justification": "Mot « que » superflu retiré.",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "53",
+   "nature": "forme",
+   "certitude": "sûr",
+   "justification": "Coquille « du le droit » corrigée, ponctuation.",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "57",
+   "nature": "forme",
+   "certitude": "ambigu",
+   "justification": "« critères d'agrément » devient « exigences relatives à l'agrément » : alignement terminologique.",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "RGPD",
+   "article": "64",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Ajout des critères de certification (art. 42, paragraphe 5) aux projets soumis à l'avis du comité : élargit son champ.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "RGPD",
+   "article": "65",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "« ou » devient « et », plus un cas ajouté (objection sans suite) : change les conditions de déclenchement du règlement des litiges.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "RGPD",
+   "article": "69",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Le renvoi à l'art. 70, paragraphe 1, point b) devient paragraphes 1 et 2 : élargit les demandes de la Commission couvertes.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "RGPD",
+   "article": "70",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Mission du comité : il n'agrée plus les organismes, il approuve les critères de certification et tient le registre des labels.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "RGPD",
+   "article": "76",
+   "nature": "forme",
+   "certitude": "sûr",
+   "justification": "Numéro de note de bas de page (21) devenu (3).",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "3",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouveau champ territorial : responsables hors UE qui suivent le comportement de personnes en France.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "8",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Concertation obligatoire et nouvelle mission de la CNIL sur l'innovation en IA.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "16",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvelle compétence de sanction (organisations altruistes, plateformes en ligne).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "18",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Dérogation au secret professionnel au profit de la CNIL.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "19",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Pouvoirs de contrôle étendus au règlement sur les services numériques.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "20",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvelle procédure d'engagements pour les plateformes en ligne.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "20-1",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvel article : pouvoirs d'enquête de la CNIL (gouvernance des données).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "21",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouveau cas d'urgence : demande d'effacement d'un mineur restée sans réponse.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "22",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Procédure devant la formation restreinte modifiée (observations, auditions).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "22-1",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Montants relevés (100 000 euros, 500 euros par jour) au-delà de 50 M€ de chiffre d'affaires.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "28",
+   "nature": "forme",
+   "certitude": "sûr",
+   "justification": "Renvois renumérotés (II devient III, III devient IV) après la réorganisation de l'art. 20.",
+   "regles": "forme",
+   "llm_seul": "forme",
+   "hybride": "forme"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "38",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvelles entités pouvant être mandatées (associations de consommateurs, syndicats).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "65",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Champ des traitements de santé exemptés modifié, nouvelles finalités.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "66",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Régime des référentiels de santé réécrit.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "73",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Méthodologies de référence : procédure d'adoption modifiée.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "76",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvelle dispense d'avis du comité éthique pour certaines recherches.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "124-1",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvelle mission : registre des organisations altruistes.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "124-2",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvelle procédure d'enregistrement.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "124-3",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouveau droit de réclamation auprès de la CNIL.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "124-4",
+   "nature": "fond",
+   "certitude": "ambigu",
+   "justification": "Clause d'articulation « sans préjudice » : surtout déclarative.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "124-5",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Nouvelle compétence de la CNIL sur les plateformes en ligne.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "125",
+   "nature": "forme",
+   "certitude": "ambigu",
+   "justification": "Mise à jour du « compteur » d'application outre-mer (référence à la dernière loi modificative).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "128",
+   "nature": "forme",
+   "certitude": "ambigu",
+   "justification": "Suppression d'une adaptation locale devenue sans objet (conséquence de la suppression de l'art. 37).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "37",
+   "nature": "fond",
+   "certitude": "sûr",
+   "justification": "Suppression du régime d'action de groupe de cette loi.",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  },
+  {
+   "code": "LOI_INFORMATIQUE_LIBERTES",
+   "article": "127",
+   "nature": "forme",
+   "certitude": "ambigu",
+   "justification": "Disposition outre-mer devenue sans objet (conséquence de la suppression de l'art. 37).",
+   "regles": "fond",
+   "llm_seul": "forme",
+   "hybride": "fond"
+  }
+ ],
+ "metriques": {
+  "tous|regles": {
+   "n": 40,
+   "exactitude": 0.9,
+   "precision_fond": 0.8666666666666667,
+   "rappel_fond": 1.0,
+   "f1_fond": 0.9285714285714286,
+   "fond_rates": 0,
+   "faux_fond": 4
+  },
+  "tous|llm_seul": {
+   "n": 40,
+   "exactitude": 0.35,
+   "precision_fond": 0.0,
+   "rappel_fond": 0.0,
+   "f1_fond": 0.0,
+   "fond_rates": 26,
+   "faux_fond": 0
+  },
+  "tous|hybride": {
+   "n": 40,
+   "exactitude": 0.9,
+   "precision_fond": 0.8666666666666667,
+   "rappel_fond": 1.0,
+   "f1_fond": 0.9285714285714286,
+   "fond_rates": 0,
+   "faux_fond": 4
+  },
+  "sûrs|regles": {
+   "n": 32,
+   "exactitude": 1.0,
+   "precision_fond": 1.0,
+   "rappel_fond": 1.0,
+   "f1_fond": 1.0,
+   "fond_rates": 0,
+   "faux_fond": 0
+  },
+  "sûrs|llm_seul": {
+   "n": 32,
+   "exactitude": 0.21875,
+   "precision_fond": 0.0,
+   "rappel_fond": 0.0,
+   "f1_fond": 0.0,
+   "fond_rates": 25,
+   "faux_fond": 0
+  },
+  "sûrs|hybride": {
+   "n": 32,
+   "exactitude": 1.0,
+   "precision_fond": 1.0,
+   "rappel_fond": 1.0,
+   "f1_fond": 1.0,
+   "fond_rates": 0,
+   "faux_fond": 0
+  }
+ }
+}

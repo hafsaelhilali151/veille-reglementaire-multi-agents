@@ -1,0 +1,1146 @@
+[
+ {
+  "jeu": "UE",
+  "n": 30,
+  "filtre": "non",
+  "mode": "bm25",
+  "Hit@1": 0.43333333333333335,
+  "Hit@5": 0.7333333333333333,
+  "MRR": 0.5522222222222222,
+  "echecs": [
+   [
+    "Quels grands principes doit respecter tout traitement de données personnelles ?",
+    [
+     [
+      "RGPD",
+      "5"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "2"
+     ],
+     [
+      "RGPD",
+      "9"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "94"
+     ]
+    ]
+   ],
+   [
+    "Comment faire supprimer mes données personnelles ?",
+    [
+     [
+      "RGPD",
+      "17"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "94"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "2"
+     ],
+     [
+      "AI_ACT",
+      "101"
+     ]
+    ]
+   ],
+   [
+    "Puis-je récupérer mes données pour les transférer à un autre fournisseur ?",
+    [
+     [
+      "RGPD",
+      "20"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "26"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "113"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "112"
+     ]
+    ]
+   ],
+   [
+    "Dans quel délai faut-il signaler une fuite de données à l'autorité de contrôle ?",
+    [
+     [
+      "RGPD",
+      "33"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "36"
+     ],
+     [
+      "RGPD",
+      "60"
+     ],
+     [
+      "RGPD",
+      "64"
+     ]
+    ]
+   ],
+   [
+    "Les entreprises doivent-elles former leur personnel à l'IA ?",
+    [
+     [
+      "AI_ACT",
+      "4"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "47"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "18"
+     ],
+     [
+      "RGPD",
+      "78"
+     ]
+    ]
+   ],
+   [
+    "Quelles pratiques d'intelligence artificielle sont interdites ?",
+    [
+     [
+      "AI_ACT",
+      "5"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "108"
+     ],
+     [
+      "AI_ACT",
+      "110"
+     ],
+     [
+      "AI_ACT",
+      "65"
+     ]
+    ]
+   ],
+   [
+    "Comment savoir si un système d'IA est classé à haut risque ?",
+    [
+     [
+      "AI_ACT",
+      "6"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "25"
+     ],
+     [
+      "AI_ACT",
+      "80"
+     ],
+     [
+      "AI_ACT",
+      "75"
+     ]
+    ]
+   ],
+   [
+    "Quelles sanctions financières prévoit le règlement sur l'intelligence artificielle ?",
+    [
+     [
+      "AI_ACT",
+      "99"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "108"
+     ],
+     [
+      "AI_ACT",
+      "110"
+     ],
+     [
+      "AI_ACT",
+      "65"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "UE",
+  "n": 30,
+  "filtre": "non",
+  "mode": "vecteur",
+  "Hit@1": 0.5,
+  "Hit@5": 0.9,
+  "MRR": 0.6566666666666666,
+  "echecs": [
+   [
+    "Comment prouver qu'une personne a donné son accord au traitement de ses données ?",
+    [
+     [
+      "RGPD",
+      "7"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "106"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "98"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "102"
+     ]
+    ]
+   ],
+   [
+    "Comment faire supprimer mes données personnelles ?",
+    [
+     [
+      "RGPD",
+      "17"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "102"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "99"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "6"
+     ]
+    ]
+   ],
+   [
+    "Puis-je récupérer mes données pour les transférer à un autre fournisseur ?",
+    [
+     [
+      "RGPD",
+      "20"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "112"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "124"
+     ],
+     [
+      "RGPD",
+      "45"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "UE",
+  "n": 30,
+  "filtre": "non",
+  "mode": "hybride",
+  "Hit@1": 0.5,
+  "Hit@5": 0.8666666666666667,
+  "MRR": 0.636111111111111,
+  "echecs": [
+   [
+    "Comment prouver qu'une personne a donné son accord au traitement de ses données ?",
+    [
+     [
+      "RGPD",
+      "7"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "119"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "106"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "98"
+     ]
+    ]
+   ],
+   [
+    "Comment faire supprimer mes données personnelles ?",
+    [
+     [
+      "RGPD",
+      "17"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "102"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "99"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "6"
+     ]
+    ]
+   ],
+   [
+    "Puis-je récupérer mes données pour les transférer à un autre fournisseur ?",
+    [
+     [
+      "RGPD",
+      "20"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "112"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "113"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "124"
+     ]
+    ]
+   ],
+   [
+    "Quelles sanctions financières prévoit le règlement sur l'intelligence artificielle ?",
+    [
+     [
+      "AI_ACT",
+      "99"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "110"
+     ],
+     [
+      "AI_ACT",
+      "102"
+     ],
+     [
+      "AI_ACT",
+      "109"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "UE",
+  "n": 30,
+  "filtre": "oui",
+  "mode": "bm25",
+  "Hit@1": 0.4666666666666667,
+  "Hit@5": 0.7333333333333333,
+  "MRR": 0.5788888888888889,
+  "echecs": [
+   [
+    "Quels grands principes doit respecter tout traitement de données personnelles ?",
+    [
+     [
+      "RGPD",
+      "5"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "9"
+     ],
+     [
+      "RGPD",
+      "4"
+     ],
+     [
+      "AI_ACT",
+      "25"
+     ]
+    ]
+   ],
+   [
+    "Comment faire supprimer mes données personnelles ?",
+    [
+     [
+      "RGPD",
+      "17"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "101"
+     ],
+     [
+      "RGPD",
+      "4"
+     ],
+     [
+      "RGPD",
+      "47"
+     ]
+    ]
+   ],
+   [
+    "Puis-je récupérer mes données pour les transférer à un autre fournisseur ?",
+    [
+     [
+      "RGPD",
+      "20"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "26"
+     ],
+     [
+      "AI_ACT",
+      "60"
+     ],
+     [
+      "RGPD",
+      "46"
+     ]
+    ]
+   ],
+   [
+    "Dans quel délai faut-il signaler une fuite de données à l'autorité de contrôle ?",
+    [
+     [
+      "RGPD",
+      "33"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "36"
+     ],
+     [
+      "RGPD",
+      "60"
+     ],
+     [
+      "RGPD",
+      "64"
+     ]
+    ]
+   ],
+   [
+    "Les entreprises doivent-elles former leur personnel à l'IA ?",
+    [
+     [
+      "AI_ACT",
+      "4"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "47"
+     ],
+     [
+      "RGPD",
+      "78"
+     ],
+     [
+      "AI_ACT",
+      "63"
+     ]
+    ]
+   ],
+   [
+    "Quelles pratiques d'intelligence artificielle sont interdites ?",
+    [
+     [
+      "AI_ACT",
+      "5"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "108"
+     ],
+     [
+      "AI_ACT",
+      "110"
+     ],
+     [
+      "AI_ACT",
+      "65"
+     ]
+    ]
+   ],
+   [
+    "Comment savoir si un système d'IA est classé à haut risque ?",
+    [
+     [
+      "AI_ACT",
+      "6"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "25"
+     ],
+     [
+      "AI_ACT",
+      "80"
+     ],
+     [
+      "AI_ACT",
+      "75"
+     ]
+    ]
+   ],
+   [
+    "Quelles sanctions financières prévoit le règlement sur l'intelligence artificielle ?",
+    [
+     [
+      "AI_ACT",
+      "99"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "108"
+     ],
+     [
+      "AI_ACT",
+      "110"
+     ],
+     [
+      "AI_ACT",
+      "65"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "UE",
+  "n": 30,
+  "filtre": "oui",
+  "mode": "vecteur",
+  "Hit@1": 0.6333333333333333,
+  "Hit@5": 0.9,
+  "MRR": 0.7527777777777778,
+  "echecs": [
+   [
+    "Comment prouver qu'une personne a donné son accord au traitement de ses données ?",
+    [
+     [
+      "RGPD",
+      "7"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "16"
+     ],
+     [
+      "RGPD",
+      "34"
+     ],
+     [
+      "RGPD",
+      "86"
+     ]
+    ]
+   ],
+   [
+    "Comment faire supprimer mes données personnelles ?",
+    [
+     [
+      "RGPD",
+      "17"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "10"
+     ],
+     [
+      "RGPD",
+      "85"
+     ],
+     [
+      "RGPD",
+      "4"
+     ]
+    ]
+   ],
+   [
+    "Puis-je récupérer mes données pour les transférer à un autre fournisseur ?",
+    [
+     [
+      "RGPD",
+      "20"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "45"
+     ],
+     [
+      "RGPD",
+      "13"
+     ],
+     [
+      "RGPD",
+      "44"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "UE",
+  "n": 30,
+  "filtre": "oui",
+  "mode": "hybride",
+  "Hit@1": 0.7,
+  "Hit@5": 0.9,
+  "MRR": 0.7705555555555554,
+  "echecs": [
+   [
+    "Comment faire supprimer mes données personnelles ?",
+    [
+     [
+      "RGPD",
+      "17"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "4"
+     ],
+     [
+      "RGPD",
+      "10"
+     ],
+     [
+      "RGPD",
+      "85"
+     ]
+    ]
+   ],
+   [
+    "Puis-je récupérer mes données pour les transférer à un autre fournisseur ?",
+    [
+     [
+      "RGPD",
+      "20"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "71"
+     ],
+     [
+      "RGPD",
+      "45"
+     ],
+     [
+      "RGPD",
+      "13"
+     ]
+    ]
+   ],
+   [
+    "Quelles sanctions financières prévoit le règlement sur l'intelligence artificielle ?",
+    [
+     [
+      "AI_ACT",
+      "99"
+     ]
+    ],
+    [
+     [
+      "AI_ACT",
+      "110"
+     ],
+     [
+      "AI_ACT",
+      "102"
+     ],
+     [
+      "AI_ACT",
+      "109"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "FR",
+  "n": 12,
+  "filtre": "non",
+  "mode": "bm25",
+  "Hit@1": 0.5,
+  "Hit@5": 0.6666666666666666,
+  "MRR": 0.5694444444444445,
+  "echecs": [
+   [
+    "Comment puis-je accéder à mes données de santé ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "64"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "77"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "99"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "105"
+     ]
+    ]
+   ],
+   [
+    "Quel principe général ouvre la loi Informatique et Libertés ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "1"
+     ]
+    ],
+    [
+     [
+      "RGPD",
+      "44"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "25"
+     ],
+     [
+      "AI_ACT",
+      "51"
+     ]
+    ]
+   ],
+   [
+    "Comment exercer mes droits sur un fichier intéressant la sûreté de l'État ou la défense ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "118"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "33"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "115"
+     ]
+    ]
+   ],
+   [
+    "Puis-je faire effacer des données collectées quand j'étais mineur ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "51"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "48"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "45"
+     ],
+     [
+      "RGPD",
+      "17"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "FR",
+  "n": 12,
+  "filtre": "non",
+  "mode": "vecteur",
+  "Hit@1": 0.5833333333333334,
+  "Hit@5": 0.8333333333333334,
+  "MRR": 0.6666666666666666,
+  "echecs": [
+   [
+    "Qui prononce les sanctions au sein de la CNIL ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "16"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "19"
+     ],
+     [
+      "RGPD",
+      "84"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20-1"
+     ]
+    ]
+   ],
+   [
+    "Comment exercer mes droits sur un fichier intéressant la sûreté de l'État ou la défense ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "118"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "31"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "33"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "FR",
+  "n": 12,
+  "filtre": "non",
+  "mode": "hybride",
+  "Hit@1": 0.5,
+  "Hit@5": 0.8333333333333334,
+  "MRR": 0.6319444444444444,
+  "echecs": [
+   [
+    "Qui prononce les sanctions au sein de la CNIL ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "16"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20-1"
+     ],
+     [
+      "RGPD",
+      "84"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "11"
+     ]
+    ]
+   ],
+   [
+    "Comment exercer mes droits sur un fichier intéressant la sûreté de l'État ou la défense ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "118"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "33"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "31"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "FR",
+  "n": 12,
+  "filtre": "oui",
+  "mode": "bm25",
+  "Hit@1": 0.5833333333333334,
+  "Hit@5": 0.75,
+  "MRR": 0.6277777777777779,
+  "echecs": [
+   [
+    "Comment puis-je accéder à mes données de santé ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "64"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "77"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "99"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "105"
+     ]
+    ]
+   ],
+   [
+    "Quel principe général ouvre la loi Informatique et Libertés ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "1"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "25"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "124-4"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "76"
+     ]
+    ]
+   ],
+   [
+    "Comment exercer mes droits sur un fichier intéressant la sûreté de l'État ou la défense ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "118"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "33"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "115"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "FR",
+  "n": 12,
+  "filtre": "oui",
+  "mode": "vecteur",
+  "Hit@1": 0.5833333333333334,
+  "Hit@5": 0.8333333333333334,
+  "MRR": 0.6666666666666666,
+  "echecs": [
+   [
+    "Qui prononce les sanctions au sein de la CNIL ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "16"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "19"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20-1"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "102"
+     ]
+    ]
+   ],
+   [
+    "Comment exercer mes droits sur un fichier intéressant la sûreté de l'État ou la défense ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "118"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "31"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "33"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "jeu": "FR",
+  "n": 12,
+  "filtre": "oui",
+  "mode": "hybride",
+  "Hit@1": 0.6666666666666666,
+  "Hit@5": 0.8333333333333334,
+  "MRR": 0.7152777777777777,
+  "echecs": [
+   [
+    "Qui prononce les sanctions au sein de la CNIL ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "16"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20-1"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "11"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20"
+     ]
+    ]
+   ],
+   [
+    "Comment exercer mes droits sur un fichier intéressant la sûreté de l'État ou la défense ?",
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "118"
+     ]
+    ],
+    [
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "33"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "20"
+     ],
+     [
+      "LOI_INFORMATIQUE_LIBERTES",
+      "31"
+     ]
+    ]
+   ]
+  ]
+ }
+]

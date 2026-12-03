@@ -122,12 +122,18 @@ with onglets[0]:
                       "Expliquer, résumer", "Contrôler le LLM"],
             "Outil": ["Code (difflib)", "Règles", "RAG hybride", "LLM local", "Code (vérification)"],
         }))
-    st.subheader("Évaluation de la recherche (30 questions)")
-    st.table(pd.DataFrame({
-        "Méthode": ["BM25 (mots-clés)", "Vectorielle (sens)", "Hybride, poids égaux", "Hybride, BM25 × 0,5 (retenue)"],
-        "Hit@1": ["43 %", "63 %", "63 %", "67 %"], "Hit@5": ["70 %", "90 %", "87 %", "90 %"],
-        "MRR": ["0,56", "0,75", "0,71", "0,74"],
-    }))
+    st.subheader("Évaluation (détails : eval/RESULTATS.md)")
+    e1, e2 = st.columns(2)
+    with e1:
+        st.markdown("**Recherche RAG, hybride avec filtre de juridiction**")
+        st.table(pd.DataFrame({"Questions": ["UE (30)", "FR (12)"], "Hit@1": ["70 %", "67 %"],
+                               "Hit@5": ["90 %", "83 %"], "MRR": ["0,77", "0,72"]}))
+    with e2:
+        st.markdown("**Tri forme / fond (40 modifications réelles)**")
+        st.table(pd.DataFrame({"Système": ["LLM seul", "Hybride (notre système)"],
+                               "Exactitude": ["35 %", "90 %"], "Rappel « fond »": ["0 %", "100 %"],
+                               "Fond ratés": ["26", "0"]}))
+    st.caption("Réponses sourcées : 0 référence inventée, 100 % des réponses citent une source vérifiée.")
 
 # --------------------------------------------------------------------------- #
 # 2. Comparer deux versions

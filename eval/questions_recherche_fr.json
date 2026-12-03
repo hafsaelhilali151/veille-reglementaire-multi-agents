@@ -1,0 +1,14 @@
+[
+  {"question": "Quelle est l'autorité française chargée du contrôle de la protection des données ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "8"]]},
+  {"question": "Combien de membres composent la CNIL et qui les désigne ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "9"]]},
+  {"question": "Qui prononce les sanctions au sein de la CNIL ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "16"]]},
+  {"question": "Quelles mesures le président de la CNIL peut-il prendre contre un responsable de traitement ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "20"]]},
+  {"question": "Une association peut-elle agir au nom d'une personne pour une réclamation auprès de la CNIL ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "38"]]},
+  {"question": "En France, à partir de quel âge un mineur peut-il consentir seul aux services en ligne ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "45"]]},
+  {"question": "Que deviennent mes données personnelles après mon décès ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "85"]]},
+  {"question": "Comment puis-je accéder à mes données de santé ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "64"]]},
+  {"question": "Quel principe général ouvre la loi Informatique et Libertés ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "1"]]},
+  {"question": "Qui tient le registre des organisations altruistes en matière de données ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "124-1"]]},
+  {"question": "Comment exercer mes droits sur un fichier intéressant la sûreté de l'État ou la défense ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "118"]]},
+  {"question": "Puis-je faire effacer des données collectées quand j'étais mineur ?", "attendu": [["LOI_INFORMATIQUE_LIBERTES", "51"]]}
+]
